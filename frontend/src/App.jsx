@@ -495,7 +495,7 @@ export default function App() {
                     Your Resume Score
                   </h2>
                   <p className="text-xs sm:text-sm text-slate-500 mt-0.5">
-                    Calculated from hybrid fit ({result.hybrid_similarity_score}%), section structure, and measurable impact.
+                    Calculated from job description match ({result.tfidf_match_score}%), section structure, and measurable impact.
                   </p>
                 </div>
               </div>
@@ -546,16 +546,13 @@ export default function App() {
                   <span className="px-2.5 py-1 rounded-full bg-white border border-slate-200 font-bold text-slate-700">
                     TF-IDF: {result.tfidf_match_score}%
                   </span>
-                  <span className="px-2.5 py-1 rounded-full bg-white border border-slate-200 font-bold text-slate-700">
-                    Semantic: {result.semantic_match_score}%
-                  </span>
                 </div>
               </div>
 
               <div>
                 <p className="text-sm font-bold text-slate-800">{atsHeadline}</p>
                 <p className="text-xs text-slate-500 mt-0.5">
-                  This score represents how well your resume performs in automated ATS parsing ({result.parsing_health?.status}) and role keyword alignment.
+                  This score represents how well your resume performs in automated ATS parsing and role keyword alignment.
                 </p>
               </div>
 

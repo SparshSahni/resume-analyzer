@@ -191,6 +191,8 @@ def analyze_resume(raw_text: str, jd_text: str = "") -> dict:
         "has_jd": has_jd,
         "ats_score": ats_score,
         "tfidf_match_score": round(tfidf_score, 2),
+        "hybrid_similarity_score": round(tfidf_score, 2),
+        "parsing_health": {"word_count": len(raw_text.split())},
         "extracted_skills": resume_skills,
         "matched_skills": jd_matched_skills,
         "missing_skills": missing_skills,
